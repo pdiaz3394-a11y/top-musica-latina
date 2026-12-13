@@ -247,3 +247,51 @@ https://mdstrm.com/audio/6598b751261d9e088a6deadd/icecast.audio
 https://stream.zeno.fm/f19941g3teruv
 #EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",La Salsa Maestra - Lima
 https://stream.zeno.fm/bg1x7btnekeuv
+#EXTINF:-1 group-title="RADIOS DEL MAULE",FM Plus 92.3 - Talca
+https://audio5.tustreaming.cl/8010/fmmas
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Paloma 97.5 - Talca
+https://audio3.tustreaming.cl/7320/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Chilena del Maule 91.7 - Talca
+https://archi-us.digitalproserver.com/chilena_maule.aac
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Lautaro 970 AM - Talca
+https://audio2.tustreaming.cl/7320/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Amiga - Talca
+http://archi-us.digitalproserver.com/amiga.aac
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Mágica 89.5 - Talca
+https://archi-us.digitalproserver.com/magica.aac
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Futura 100.7 - Talca
+http://stream5.eltelon.com/futura.aac
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Digital FM 105.5 - Talca
+https://radio.digitalfm.cl:8000/talca
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Inside FM - Curicó
+https://live.insidefm.cl/listen/insidefm/high
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Pop Radio 101.1 - Curicó
+https://live-audio-lite-1.digitalproserver.com/proxy/popradio/popradio
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Condell 92.7 - Curicó
+https://zeus.miradio.pro/radio/8090/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Curicó - Curicó
+https://stream.zeno.fm/otdiaycntj8vv
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Favoritos - Curicó
+https://zeus.miradio.pro/listen/favoritos/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Lola - Curicó
+https://centova.neonetwork.cl:9154/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Primordial - Curicó
+https://cast1.my-control-panel.com/proxy/primordial/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Maulina FM - Constitución
+https://audio5.tustreaming.cl/7010/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Mutrun - Constitución
+https://stream.islahostingla.com/8024/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Perla del Maule 106.7 - Constitución
+https://grupcomunicados.us:8084/;
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Cauquenesnet - Cauquenes
+https://c15.radioboss.fm:18476/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Bellavista 104.3 - Cauquenes
+https://stream.zeno.fm/0oad4ij5sqcvv
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Central - Cauquenes
+https://sonicpanel.totalstreaming.net/8140/stream
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Dinastía 101.9 - Cauquenes
+http://archi-us.digitalproserver.com/dinastia.aac
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Red Géminis - Cauquenes
+https://audio.streaminghd.cl:2000/stream/redgeminis/;stream.mp3
+#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Buena Nueva - Chanco
+https://archi-us.digitalproserver.com/buena-nueva.aac
