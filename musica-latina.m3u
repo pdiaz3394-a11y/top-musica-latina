@@ -173,3 +173,77 @@ https://20823.live.streamtheworld.com/LOS40_CHILE_SC
 https://ecuamedios.net/8022/stream
 #EXTINF:-1 radio="true" group-title="Chile - Radios FM",Club 80 Dance
 https://ecuamedios.net/7024/stream
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",La Chilena TV - Chile
+https://vdochile.com:3134/stream/play.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",Estacion TV - Chile
+https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Estacion Ranchera Chile (Radio)
+https://app.sonicpanelradio.com/8046/stream
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Venus FM Ranchera - Lota (Radio)
+https://hls.venusradiofm.cl/stream/venus_fm_ranchera.mp3
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Orale Radio - Calama
+https://stream.zeno.fm/2umtrdqu0nhvv
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Radio La Chukara - Santa Juana
+https://stm7.voxhd.com.br:10788/;
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Radio La Poderosa - San Fernando
+https://streaming.viphosting.cl:8022/poderosarengo
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Pudahuel - Audio
+https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUEL.mp3
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano TV",Conecta TV - Mexico
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",Ke Buena 92.9 - Ciudad de Mexico (Radio)
+https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENAAAC.aac
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Mejor 97.7 - Ciudad de Mexico (Radio)
+https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM.mp3
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Z 107.3 - Ciudad de Mexico (Radio)
+https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",Banda 93.3 - Monterrey (Radio)
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHQQ_FMAAC.aac
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Ranchera de Monterrey (Radio)
+https://streamingcwsradio30.com/8242/stream
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Z 103.5 - Ciudad Juarez (Radio)
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHEM_FMAAC.aac
+#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",Ke Buena - Iguala (Radio)
+https://streaming.servicioswebmx.com/8292/stream
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia y tropical TV",Karibena TV - Peru
+https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia y tropical TV",Radio Tropical TV - Tarapoto
+https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia y tropical TV",Turbo Mix Radio TV - Peru
+https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa TV",Radio Chalaca - Callao (HLS)
+https://servilive.com:3414/hybrid/play.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",La Fabulosa Radio y TV - Peru
+https://eu1.servers10.com:8081/8004/index.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio Master TV - Peru
+https://videoserver.tmcreativos.com:19360/radiomaster/radiomaster.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio Rumba TV - Peru
+https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio Onda Digital TV - Peru
+https://live.ondadigitaltv.com/RADIOODTV/index.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio San Borja TV - Peru
+https://stream.mediacorp.pe/srt/3/playlist.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Folclore TV",Folklore TV - Peru
+https://play.folkloretv.pe/StreamSD/index.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Folclore TV",Sanjuanera TV - Peru
+https://live.obslivestream.com/sanjuanera/index.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",TV Peruanisima - Peru
+https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Nueva Q 107.1 - Peru (Radio)
+https://mdstrm.com/audio/6839e1f153fcf56d988d5943/live.m3u8?property=aiir
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Radio Cumbia Mix - Lima
+https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Radio Karibena - Lima (Audio)
+https://karibena.egostreaming.pe/radio/6898b6e52d9e088a6de159/
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Radio Nova - Peru
+https://panel.innovatestream.pe:10989/stream
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Radiomar 106.3 - Peru (Radio)
+https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e261d2efddf5bfbc2d3d
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Radio Panamericana - Lima
+https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio?property=.com
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Panamericana Salsa Power - Peru
+https://mdstrm.com/audio/6598b751261d9e088a6deadd/icecast.audio
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Radio Salsa Peru
+https://stream.zeno.fm/f19941g3teruv
+#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",La Salsa Maestra - Lima
+https://stream.zeno.fm/bg1x7btnekeuv
