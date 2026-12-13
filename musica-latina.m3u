@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 group-title="Salsa",Tropical Moon Salsa TV
+https://srv.tropicalmoonmedia.com/musictv/musictv/playlist.m3u8
+#EXTINF:-1 group-title="Salsa",Salsa Gorda Television
+https://live20.bozztv.com/akamaissh101/ssh101/qMUAZEy/playlist.m3u8
+#EXTINF:-1 group-title="Salsa",Salsa Latina FM TV
+https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
+#EXTINF:-1 group-title="Cumbia",Cumbia Mix
+https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+#EXTINF:-1 group-title="Cumbia",Tropical Moon Cumbia TV
+https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/6.m3u8
+#EXTINF:-1 group-title="Regional mexicano",Lobo TV
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
+#EXTINF:-1 group-title="Regional mexicano",Vevo Regional Mexicano (Pluto TV)
+https://jmp2.uk/plu-64dab5fe35425100080e2991.m3u8
+#EXTINF:-1 group-title="Tropical - Bachata y merengue",Tropical Moon TV
+https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/1.m3u8
+#EXTINF:-1 group-title="Tropical - Bachata y merengue",Tu Musica HD - Republica Dominicana
+https://mlb.essastream.com:8081/tumusicahd/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Tropical - Bachata y merengue",TV Exitos - Republica Dominicana
+https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
+#EXTINF:-1 group-title="Tropical",VClassicTV Tropical - Chile
+https://5eaccbab48461.streamlock.net:1936/8222/8222/.m3u8
+#EXTINF:-1 group-title="Tropical",Tropical Music TV
+https://59a564764e2b6.streamlock.net/vallenato/tropical/playlist.m3u8
+#EXTINF:-1 group-title="Tropical",La Kalle TV - Colombia
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
+#EXTINF:-1 group-title="Tropical",Tropi Q TV
+https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8
+#EXTINF:-1 group-title="Urbano y reggaeton",Urban Mix
+https://cloud.tvomix.com/URBANMIX/index.m3u8
+#EXTINF:-1 group-title="Urbano y reggaeton",Tropical Moon Urban TV
+https://sistemastr.tropicalmoonmedia.com/vivalivepublic/BjseGwS28B/23.m3u8
+#EXTINF:-1 group-title="Urbano y reggaeton",Urbano TV - Costa Rica
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",VM Latino
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",Vevo Iconos Latinos (Pluto TV)
+https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",MusicTop
+https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",Ritmo Top Latino TV
+https://5ff3d9babae13.streamlock.net/vzzfdajnnf/vzzfdajnnf/playlist.m3u8
+#EXTINF:-1 group-title="Romantica y variada",Corazon TV
+https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8
+#EXTINF:-1 group-title="Clasicos y retro",Vintage Music
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+#EXTINF:-1 group-title="Clasicos y retro",V Classic TV - Chile
+https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
