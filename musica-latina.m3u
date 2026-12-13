@@ -99,3 +99,77 @@ https://acceso.radiosportstv.online:3022/stream/play.m3u8
 https://limited1.todostreaming.es/live/eurolatina-livestream.m3u8
 #EXTINF:-1 group-title="Urbano y reggaeton",Portal Foxmix - Colombia
 https://593b04c4c5670.streamlock.net/portalfoxmix/portalfoxmix/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV" tvg-logo="https://i.imgur.com/1UokOyN.png",FM Plus TV - Antofagasta
+https://v2.tustreaming.cl/fmplus/index.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV" tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png",Radio Pudahuel TV
+https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Dance FM TV
+https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Chocolate FM TV
+https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",AE Radio TV
+https://tls-cl.cdnz.cl/aeradio/live/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Edelweiss TV
+https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio La Serena TV
+https://5ff3d9babae13.streamlock.net/chrgkqgkyb/chrgkqgkyb/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Zona 90.3 TV
+https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",PalMundo FM TV
+https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Patagonia Radio TV
+https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Sensacion Costa TV
+https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Suyai TV
+https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Fantasia TV
+https://v2.tustreaming.cl/fantasiatv/index.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Ancoa TV - Linares
+https://v2.tustreaming.cl/radioancoatv/index.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Frecuencia Uno TV
+https://v1.tustreaming.cl/frecuencia1tv/index.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Popular TV
+https://tv.arkeo.cl:19360/8052/8052.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Teleangol Radio TV
+https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/playlist.m3u8
+#EXTINF:-1 group-title="Chile - Radio TV",Radio Duna TV
+https://mdstrm.com/live-stream-playlist/67ed8a8d6db4af9a0188555c.m3u8
+#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",FM+ 92.3 - Talca
+https://audio5.tustreaming.cl/8010/fmmas
+#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Paloma 97.5 - Talca
+https://audio3.tustreaming.cl/7320/stream
+#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Futura 100.7 - Talca
+https://sonicstream-puntual.grupozgh.cl/8166/futurafm
+#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Marisol 101.5 - Talca
+https://audio0.tustreaming.cl/7620/stream
+#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",RE7 105.9 - Talca
+https://cp.sonicpanel.stream/8050/stream
+#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Chilena del Maule
+https://archi-us.digitalproserver.com/chilena_maule.aac
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",FM Plus - Antofagasta
+https://streaming.conectaapp.cl/fmplus
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Corazon
+https://20823.live.streamtheworld.com/CORAZON_SC
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Carinosa
+https://archi-us.digitalproserver.com/carinosa-fm.aac
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Azucar Santiago
+https://audio1.tustreaming.cl:10953/azucarsantiago
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Festival
+https://stream.festival.cl/1
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Universo
+https://unlimited11-cl.dps.live/universo/aac/icecast.audio
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Concierto
+https://21933.live.streamtheworld.com/CONCIERTOAAC_SC
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Futuro
+https://20323.live.streamtheworld.com/FUTUROAAC_SC
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Rock & Pop
+https://20823.live.streamtheworld.com/ROCK_AND_POP_SC
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",FM Dos
+https://20833.live.streamtheworld.com/FMDOSAAC_SC
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Los 40 Chile
+https://20823.live.streamtheworld.com/LOS40_CHILE_SC
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Club 80 Retro
+https://ecuamedios.net/8022/stream
+#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Club 80 Dance
+https://ecuamedios.net/7024/stream
