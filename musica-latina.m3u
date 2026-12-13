@@ -295,3 +295,61 @@ http://archi-us.digitalproserver.com/dinastia.aac
 https://audio.streaminghd.cl:2000/stream/redgeminis/;stream.mp3
 #EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Buena Nueva - Chanco
 https://archi-us.digitalproserver.com/buena-nueva.aac
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",Radio Carolina TV - Chile
+https://unlimited2-cl-isp.dps.live/carolinatv/carolinatv.smil/carolinatv/livestream1/chunks.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",Romántica TV - Chile
+https://unlimited2-cl-isp.dps.live/romanticatv/romanticatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",FM Tiempo TV - Chile
+https://unlimited2-cl-isp.dps.live/fmtiempotv/fmtiempotv.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Imagina - Chile
+https://20823.live.streamtheworld.com/IMAGINA_SC
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Activa - Chile
+https://24483.live.streamtheworld.com/ACTIVA_SC
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Disney Chile - Chile
+https://unlimited11-cl.dps.live/disney/mp364k/icecast.audio
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Nostálgica FM - Chile
+https://unlimited11-cl.dps.live/nostalgica/mp3/icecast.audio
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Canal 95 Antofagasta - Chile
+https://streaming.conectaapp.cl/canal95
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Punto 7 Valparaíso - Chile
+http://unlimited3-cl.dps.live/p7valparaiso/aac/icecast.audio
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Sónar FM - Chile
+https://us-b4-pe-ev5-audio.cdn.mdstrm.com/live-audio-aw/5c915724519bce27671c4d15
+#EXTINF:-1 tvg-country="PE" group-title="Perú - TV musical",Andina RTV - Perú
+https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
+#EXTINF:-1 tvg-country="PE" group-title="Perú - Radios musicales" radio="true",La Noventera - Perú
+https://host.gometri.com/proxy/lanoventera/stream/
+#EXTINF:-1 tvg-country="AR" group-title="Argentina - TV musical",Power Max Radio TV - Argentina
+https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
+#EXTINF:-1 tvg-country="AR" group-title="Argentina - TV musical",Beats Radio TV - Argentina
+https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
+#EXTINF:-1 tvg-country="AR" group-title="Argentina - TV musical",Radio Conexión Web TV - Argentina
+https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
+#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",Planeta Cuarteto - Argentina
+https://streaming.radiosenlinea.com.ar:10763/live
+#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",La Popu 92.3 - Argentina
+https://playerservices.streamtheworld.com/api/livestream-redirect/lapopu.mp3?dist=c3-web
+#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",FM Cumbiambera - Argentina
+https://streaming1.locucionar.com/proxy/fmcumbiambera?mp=/stream
+#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",Cosquín Rock - Argentina
+https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3
+#EXTINF:-1 tvg-country="CO" group-title="Colombia - TV musical",Buenísima Radio TV - Colombia
+https://canal.mediaserver.com.co/live/buenisimatv.m3u8
+#EXTINF:-1 tvg-country="CO" group-title="Colombia - TV musical",Más Música FM TV - Colombia
+https://movil.ejeserver.com/live/masmusica.m3u8
+#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Bonita 106.7 TV - Ecuador
+https://cloudvideo.servers10.com:8081/8154/index.m3u8
+#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Cuenca Estéreo TV - Ecuador
+https://eu1.servers10.com:8081/8074/index.m3u8
+#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Alegría 98.5 TV - Ecuador
+https://video.compuwebecuador.com:3844/stream/play.m3u8
+#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Online EC - Ecuador
+https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
+#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Criolla 106.1 FM - República Dominicana
+https://streaming.grupomediosdelnorte.com:8002/stream
+#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Radio Guarachita - República Dominicana
+https://radiordomi.com/8610/stream
+#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Bravísima FM - República Dominicana
+https://radio.hostlagarto.com:9924/stream
+#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Samsdigital FM - República Dominicana
+https://stream12.hcnetwork.net:7000/stream
