@@ -353,3 +353,31 @@ https://radiordomi.com/8610/stream
 https://radio.hostlagarto.com:9924/stream
 #EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Samsdigital FM - República Dominicana
 https://stream12.hcnetwork.net:7000/stream
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Dance",Dance FM TV - Chile
+https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Retro",Rewind TV - Chile
+https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Retro",Retromúsica Televisión - Chile
+https://vdochile.com:3864/stream/play.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Retro",V Classic TV - Chile
+https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Variada",Radio Zona 90.3 TV - Chile
+https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Rock",Ritoque TV - Chile
+https://streaming.purum.cl/ritoquetv/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Club Dance Chile - Chile
+https://audio.bitsur.cl/8002/stream
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Lado B Classic Dance - Chile
+https://audio.streaminghd.cl:2000/stream/ladobclassicdance
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Mix 360 - Chile
+https://sp001.servidoresph.com:7035/stream
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - 80s y 90s" radio="true",Club Retro Hits - Chile
+https://stream.mohosting.cl/9635/stream
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - 80s y 90s" radio="true",Radio Club 80 Clásicos - Chile
+https://stream.radioclub80.cl:8002/clasicos80.mp3
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Radio Club 80 Eurobeat - Chile
+https://stream.radioclub80.cl:8032/stream.euro80flac
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Radio Club 80 Trance - Chile
+https://stream.radioclub80.cl:8052/trance80.acc
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - 80s y 90s" radio="true",Recuerdos Retro - Chile
+https://sonic.portalfoxmix.cl/8226/stream
