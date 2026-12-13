@@ -5,31 +5,37 @@ https://srv.tropicalmoonmedia.com/musictv/musictv/playlist.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/qMUAZEy/playlist.m3u8
 #EXTINF:-1 group-title="Salsa",Salsa Latina FM TV
 https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
-#EXTINF:-1 group-title="Cumbia",Cumbia Mix
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1g2H4Rx/logo-Cumbia-Mix.png" group-title="Cumbia",Cumbia Mix
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
-#EXTINF:-1 group-title="Cumbia",Tropical Moon Cumbia TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/P53HmcX/Logo-Cumbia-TV.png" group-title="Cumbia",Tropical Moon Cumbia TV
 https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/6.m3u8
 #EXTINF:-1 group-title="Regional mexicano",Lobo TV
 https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 #EXTINF:-1 group-title="Regional mexicano",Vevo Regional Mexicano (Pluto TV)
 https://jmp2.uk/plu-64dab5fe35425100080e2991.m3u8
-#EXTINF:-1 group-title="Tropical - Bachata y merengue",Tropical Moon TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="Regional mexicano",Teleritmo - Mexico
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FnszRg3/Logo-Moon-TV.png" group-title="Tropical - Bachata y merengue",Tropical Moon TV
 https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/1.m3u8
 #EXTINF:-1 group-title="Tropical - Bachata y merengue",Tu Musica HD - Republica Dominicana
 https://mlb.essastream.com:8081/tumusicahd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Tropical - Bachata y merengue",TV Exitos - Republica Dominicana
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
+#EXTINF:-1 group-title="Tropical - Bachata y merengue",La Tremenda TV - Peru
+https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Tropical",VClassicTV Tropical - Chile
 https://5eaccbab48461.streamlock.net:1936/8222/8222/.m3u8
 #EXTINF:-1 group-title="Tropical",Tropical Music TV
 https://59a564764e2b6.streamlock.net/vallenato/tropical/playlist.m3u8
-#EXTINF:-1 group-title="Tropical",La Kalle TV - Colombia
+#EXTINF:-1 tvg-logo="https://i.ibb.co/27Rnpd4M/Logo-La-Kalle-TV.png" group-title="Tropical",La Kalle TV - Colombia
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:-1 group-title="Tropical",Tropi Q TV
 https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rVKroNW.png" group-title="Tropical",Vallenato Internacional
+https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
 #EXTINF:-1 group-title="Urbano y reggaeton",Urban Mix
 https://cloud.tvomix.com/URBANMIX/index.m3u8
-#EXTINF:-1 group-title="Urbano y reggaeton",Tropical Moon Urban TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/37WVQN0/logo-Urban-TV.png" group-title="Urbano y reggaeton",Tropical Moon Urban TV
 https://sistemastr.tropicalmoonmedia.com/vivalivepublic/BjseGwS28B/23.m3u8
 #EXTINF:-1 group-title="Urbano y reggaeton",Urbano TV - Costa Rica
 https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
@@ -39,11 +45,29 @@ https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
 https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
 #EXTINF:-1 group-title="Musica latina y variada",MusicTop
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",Ritmo Top Latino TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RkfMLQ1H/Logo-Ritmo-Top-Latino-TV.png" group-title="Musica latina y variada",Ritmo Top Latino TV
 https://5ff3d9babae13.streamlock.net/vzzfdajnnf/vzzfdajnnf/playlist.m3u8
-#EXTINF:-1 group-title="Romantica y variada",Corazon TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VRl8nPZ.png" group-title="Musica latina y variada",Top Latino TV - Peru
+https://5cefcbf58ba2e.streamlock.net:543/tltvweb/latintv.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/khVMHLB/Logo-Telemusica.jpg" group-title="Musica latina y variada",Telemusica - Colombia
+https://canal.mediaserver.com.co/live/telemusica.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",Melody Channel - Colombia
+https://5b464b69d264e.streamlock.net/Channels_live/ngrp:MelodyChannel_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://mundodelamusicachile.cl/wp-content/uploads/2021/05/Sin-ti%CC%81tulo-1.png" group-title="Musica latina y variada",Mundo de la Musica TV - Chile
+https://videostreaming.cloudserverlatam.com:443/8078/8078/playlist.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",Mix TV - Peru
+https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9VrTZvq/Logo-Media-TV.png" group-title="Musica latina y variada",Media TV - Tropical Moon
+https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/3.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZzSvRJ6X/Logo-Corazon-TV.png" group-title="Romantica y variada",Corazon TV
 https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8
 #EXTINF:-1 group-title="Clasicos y retro",Vintage Music
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 #EXTINF:-1 group-title="Clasicos y retro",V Classic TV - Chile
 https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
+#EXTINF:-1 group-title="Clasicos y retro",Retro Plus TV - Chile
+https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pJZsZR8/Logo-Retro-Plus-TV-2.png" group-title="Clasicos y retro",Retro Plus TV 2 - Chile
+https://59f1cbe63db89.streamlock.net:1443/retroplussenal2/retroplussenal2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/80qfDFn/Logo-Retro-Plus-TV.png" group-title="Clasicos y retro",Retro Plus TV 3 - Chile
+https://tls-cl.cdnz.cl/retroplustvtres/live/playlist.m3u8
