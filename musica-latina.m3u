@@ -23,7 +23,7 @@ https://mlb.essastream.com:8081/tumusicahd/tracks-v1a1/mono.m3u8
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 #EXTINF:-1 group-title="Tropical - Bachata y merengue",La Tremenda TV - Peru
 https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Tropical",VClassicTV Tropical - Chile
+#EXTINF:-1 group-title="Chile",VClassicTV Tropical - Chile
 https://5eaccbab48461.streamlock.net:1936/8222/8222/.m3u8
 #EXTINF:-1 group-title="Tropical",Tropical Music TV
 https://59a564764e2b6.streamlock.net/vallenato/tropical/playlist.m3u8
@@ -53,7 +53,7 @@ https://5cefcbf58ba2e.streamlock.net:543/tltvweb/latintv.stream/playlist.m3u8
 https://canal.mediaserver.com.co/live/telemusica.m3u8
 #EXTINF:-1 group-title="Musica latina y variada",Melody Channel - Colombia
 https://5b464b69d264e.streamlock.net/Channels_live/ngrp:MelodyChannel_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://mundodelamusicachile.cl/wp-content/uploads/2021/05/Sin-ti%CC%81tulo-1.png" group-title="Musica latina y variada",Mundo de la Musica TV - Chile
+#EXTINF:-1 tvg-logo="https://mundodelamusicachile.cl/wp-content/uploads/2021/05/Sin-ti%CC%81tulo-1.png" group-title="Chile",Mundo de la Musica TV - Chile
 https://videostreaming.cloudserverlatam.com:443/8078/8078/playlist.m3u8
 #EXTINF:-1 group-title="Musica latina y variada",Mix TV - Peru
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
@@ -63,11 +63,39 @@ https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/3
 https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8
 #EXTINF:-1 group-title="Clasicos y retro",Vintage Music
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
-#EXTINF:-1 group-title="Clasicos y retro",V Classic TV - Chile
+#EXTINF:-1 group-title="Chile",V Classic TV - Chile
 https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
-#EXTINF:-1 group-title="Clasicos y retro",Retro Plus TV - Chile
+#EXTINF:-1 group-title="Chile",Retro Plus TV - Chile
 https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pJZsZR8/Logo-Retro-Plus-TV-2.png" group-title="Clasicos y retro",Retro Plus TV 2 - Chile
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pJZsZR8/Logo-Retro-Plus-TV-2.png" group-title="Chile",Retro Plus TV 2 - Chile
 https://59f1cbe63db89.streamlock.net:1443/retroplussenal2/retroplussenal2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/80qfDFn/Logo-Retro-Plus-TV.png" group-title="Clasicos y retro",Retro Plus TV 3 - Chile
+#EXTINF:-1 tvg-logo="https://i.ibb.co/80qfDFn/Logo-Retro-Plus-TV.png" group-title="Chile",Retro Plus TV 3 - Chile
 https://tls-cl.cdnz.cl/retroplustvtres/live/playlist.m3u8
+#EXTINF:-1 group-title="Chile",13 Festival - Chile
+https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
+#EXTINF:-1 group-title="Chile",Rewind TV - Chile
+https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
+#EXTINF:-1 group-title="Chile",Sabor TV - Chile
+https://v1.tustreaming.cl/sabortv/index.m3u8
+#EXTINF:-1 group-title="Chile",Retromusica Television - Chile
+https://vdochile.com:3864/stream/play.m3u8
+#EXTINF:-1 group-title="Chile",Ritoque TV - Chile
+https://streaming.purum.cl/ritoquetv/index.m3u8
+#EXTINF:-1 group-title="Chile",Genial TV - Chile
+https://v1.tustreaming.cl/genialtv/index.m3u8
+#EXTINF:-1 group-title="Chile",Solo Bailalo - Chile
+https://5ff3d9babae13.streamlock.net/8016/8016/playlist.m3u8
+#EXTINF:-1 group-title="Chile",La Granja TV - Chile
+https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",PowerHD - Argentina
+https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
+#EXTINF:-1 group-title="Clasicos y retro",Retroclub - Argentina
+https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
+#EXTINF:-1 group-title="Folclore",Folcloreando TV - Argentina
+https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",Zona Music TV - Costa Rica
+https://acceso.radiosportstv.online:3022/stream/play.m3u8
+#EXTINF:-1 group-title="Musica latina y variada",EuroLatina TV - Espana
+https://limited1.todostreaming.es/live/eurolatina-livestream.m3u8
+#EXTINF:-1 group-title="Urbano y reggaeton",Portal Foxmix - Colombia
+https://593b04c4c5670.streamlock.net/portalfoxmix/portalfoxmix/playlist.m3u8
