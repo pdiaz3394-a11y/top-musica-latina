@@ -947,3 +947,65 @@ https://miradio.f96.cl/8006/stream
 https://sonic01.zglobalhost.com/8076/stream
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",RDM Radio - Molina
 https://usa16.fastcast4u.com/proxy/deren?mp=/1
+#EXTINF:-1 tvg-country="PY" group-title="Paraguay - TV musical",Venus Media TV - Paraguay
+https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
+
+#EXTINF:-1 tvg-country="PY" group-title="Paraguay - TV musical",Alcance FM Play TV - Paraguay
+https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
+
+#EXTINF:-1 tvg-country="PY" group-title="Paraguay - TV musical",Dismar Radio TV - Paraguay
+https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
+
+#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",America Estereo Quito TV
+https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
+
+#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Antena Uno Radio Video
+https://tvdatta.com:3578/live/antenaunolive.m3u8
+
+#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Bacan Te Veo TV
+https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
+
+#EXTINF:-1 tvg-country="BR" group-title="Brasil - Rock",Lamore Rock Show TV
+https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV",Radio Graneros TV
+https://5ff3d9babae13.streamlock.net/rravdcnywy/rravdcnywy/playlist.m3u8
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Play FM 100.9 - Chile
+https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",FM Okey - Chile
+https://streaming.fmokey.cl/moviles.mp3
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",FM Oyeme - Chile
+https://sonic.portalfoxmix.club/8128/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Isadora
+https://streaming.comunicacioneschile.net/9326/stream.aac
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Salsa y tropical" radio="true",Charanga Latina
+https://sonic.portalfoxmix.club/8046/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Dance" radio="true",Europa Beat
+https://s4.radio.co/s13e4f2090/listen
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",SuperStereo Network
+https://icecast.centaury.cl:7610/SSDEMO
+
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Clasica FM Chile
+https://sp001.servidoresph.com:8130/;
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Talca FM Online - Clasicos
+https://sonic.streamingchilenos.com:7047/;
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Contagio 88.1 - Talca
+https://sonic.mallocohosting.cl/8064/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Universidad de Talca - Clasica
+http://iradio.utalca.cl:8000/fm
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Universidad de Talca - Folclore
+http://iradio.utalca.cl:8000/am
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Oleajes 92.5 - Constitucion
+https://audio3.tustreaming.cl/7180/stream
