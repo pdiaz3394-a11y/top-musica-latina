@@ -1009,3 +1009,32 @@ http://iradio.utalca.cl:8000/am
 
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Oleajes 92.5 - Constitucion
 https://audio3.tustreaming.cl/7180/stream
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Magica 89.5 FM - Talca
+https://archi-us.digitalproserver.com/magica.aac
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Marisol 101.5 FM - Talca
+https://audio0.tustreaming.cl/7620/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Tu Musica FM - Talca
+https://stream-175.surfernetwork.com/np94fazb5nhvv
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Lola FM - Curico
+https://centova.neonetwork.cl:9154/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Inolvidable FM - Curico
+https://hallstreaming.com/listen/inolvidable_online/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Favoritos - Curico
+https://zeus.miradio.pro/listen/favoritos/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Primordial - Curico
+https://cast1.my-control-panel.com/proxy/primordial/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Concepto Online - Linares
+https://stream.zeno.fm/fkn8ndkwty8uv
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Fantasia FM - Molina
+https://app0102.sonicpanelradio.com:8374/stream
+
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Especial 100.3 FM - Molina
+https://sonic01.zglobalhost.com/8076/stream
