@@ -923,3 +923,27 @@ https://sonic.portalfoxmix.cl/8226/stream
 https://jmp2.uk/plu-6a73b8f1744143378ce88eae.m3u8
 #EXTINF:-1 tvg-country="PE" group-title="Cumbia peruana",Mas Cumbia TV
 https://ca2.inka.net.pe/mascumbiatvonline/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Club 80 Latinos - Talca
+https://stream.radioclub80.cl:8012/live.mp3
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Estacion 7 - Talca
+https://stream.zeno.fm/98qgbdkckfhvv
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Tu Musica FM - Talca
+https://stream-175.surfernetwork.com/np94fazb5nhvv
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Zona 4 FM - Talca
+https://audio4.tustreaming.cl/7520/zona4fm;
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Studio Radio - Linares
+https://radios.linkinmedia.cl:8080/stream
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Concepto - Linares
+https://stream.zeno.fm/fkn8ndkwty8uv
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Sinfonica - Linares
+https://stream.zeno.fm/9wzpfshiu2nvv
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",La Super Estacion - Maule
+https://sp.totalstreaming.net/8034/stream
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",La Voz de Maule
+https://stream.zeno.fm/348dvnqcn98uv
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio 7 Tazas - Molina
+https://miradio.f96.cl/8006/stream
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Especial FM - Molina
+https://sonic01.zglobalhost.com/8076/stream
+#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",RDM Radio - Molina
+https://usa16.fastcast4u.com/proxy/deren?mp=/1
