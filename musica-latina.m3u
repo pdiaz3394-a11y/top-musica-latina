@@ -1038,3 +1038,5 @@ https://app0102.sonicpanelradio.com:8374/stream
 
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Especial 100.3 FM - Molina
 https://sonic01.zglobalhost.com/8076/stream
+#EXTINF:-1 tvg-country="MX" tvg-logo="https://i.postimg.cc/1Xz8HGWF/freetvbanda.png" group-title="TV - México",🇲🇽 FreeTV Banda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16334
