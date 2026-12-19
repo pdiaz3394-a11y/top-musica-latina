@@ -1041,3 +1041,11 @@ https://sonic01.zglobalhost.com/8076/stream
 
 #EXTINF:-1 tvg-country="MX" tvg-logo="https://i.ibb.co/qLhMfbDs/Logo-Free-TV-Banda.png" group-title="TV - México",🇲🇽 FreeTV Banda HD
 https://jmp2.uk/rok-b1ad1b681f5d5b2eb071445b284336ff.m3u8
+#EXTINF:-1 tvg-name="Pasión Ranchera" tvg-logo="https://cdn.m3u.cl/logo/1722_Pasion_Ranchera.png" tvg-country="CL" group-title="Rancheras y Regional Mexicano",Pasión Ranchera
+https://tv.arkeo.cl:19360/8068/8068.m3u8?WebM3UCL
+#EXTINF:-1 tvg-name="Conecta TV" tvg-logo="https://cdn.m3u.cl/logo/16_Conecta_TV.png" tvg-country="MX" group-title="Rancheras y Regional Mexicano",Conecta TV
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8?WebM3UCL
+#EXTINF:-1 tvg-name="MCRT Banda" tvg-logo="https://cdn.m3u.cl/logo/949_MCRT_Banda.png" tvg-country="CA" group-title="Rancheras y Regional Mexicano",MCRT Banda
+https://stmv.negotv.com/bandamx/bandamx/playlist.m3u8?WebM3UCL
+#EXTINF:-1 tvg-name="Teleritmo" tvg-logo="https://m3u.cl/logo/680_Teleritmo.png" tvg-country="MX" group-title="Rancheras y Regional Mexicano",Teleritmo
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?WebM3UCL
