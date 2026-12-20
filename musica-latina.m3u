@@ -1049,3 +1049,21 @@ https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8?WebM3UCL
 https://stmv.negotv.com/bandamx/bandamx/playlist.m3u8?WebM3UCL
 #EXTINF:-1 tvg-name="Teleritmo" tvg-logo="https://m3u.cl/logo/680_Teleritmo.png" tvg-country="MX" group-title="Rancheras y Regional Mexicano",Teleritmo
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?WebM3UCL
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",FM Más 99.9 TV - Longaví
+https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",Radio Favorita TV - Curicó
+https://freya.mivideo.pro/favoritatv2/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",Vía 7 TV - Longaví
+https://iptv.intersurtv.cl/via7_longavi/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV Regional" radio="false",Central TV
+https://freya.mivideo.pro/centraltv/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV Regional" radio="false",ContiVisión - Constitución
+https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV Regional" radio="false",En Línea Maule TV
+https://v2.tustreaming.cl/enlineamauletv/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",Radio Vida TV - Curicó
+https://v2.tustreaming.cl/radiovidacurico/index.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - TV Regional" radio="false",UTalca TV - Talca
+https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
+#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",Ciudadano Radio TV
+https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8
