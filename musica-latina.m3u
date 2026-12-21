@@ -1067,3 +1067,5 @@ https://v2.tustreaming.cl/radiovidacurico/index.m3u8
 https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",Ciudadano Radio TV
 https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Primicia Pelluhue TV" tvg-logo="https://app.radioprimiciapelluhue.cl/uploads/logos/logo_1767216546_logo.png" group-title="Chile - Maule",🇨🇱 Radio Primicia Pelluhue TV
+https://vdochile.com:3246/live/hcggapyulive.m3u8
