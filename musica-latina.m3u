@@ -1069,3 +1069,5 @@ https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunk
 https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Primicia Pelluhue TV" tvg-logo="https://app.radioprimiciapelluhue.cl/uploads/logos/logo_1767216546_logo.png" group-title="Chile - Maule",🇨🇱 Radio Primicia Pelluhue TV
 https://vdochile.com:3246/live/hcggapyulive.m3u8
+#EXTINF:-1 tvg-id="FMExclusiva.cl" tvg-name="FM Exclusiva Talca" radio="true" group-title="Radios Chile",🇨🇱 FM Exclusiva 90.9 - Talca
+https://audio.streaminghd.cl:9148/stream/;stream.mp3
