@@ -1071,3 +1071,5 @@ https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8
 https://vdochile.com:3246/live/hcggapyulive.m3u8
 #EXTINF:-1 tvg-id="FMExclusiva.cl" tvg-name="FM Exclusiva Talca" radio="true" group-title="Radios Chile",🇨🇱 FM Exclusiva 90.9 - Talca
 https://audio.streaminghd.cl:9148/stream/;stream.mp3
+#EXTINF:-1 tvg-id="RadioCondell.cl" tvg-name="Radio Condell Curicó" radio="true" group-title="Radios Chile",🇨🇱 Radio Condell 92.7 FM - Curicó
+http://5.9.65.9:8037/stream
