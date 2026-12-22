@@ -631,3 +631,31 @@ https://vdochile.com:3246/live/hcggapyulive.m3u8
 https://audio.streaminghd.cl:9148/stream/;stream.mp3
 #EXTINF:-1 tvg-id="RadioCondell.cl" tvg-name="Radio Condell Curicó" radio="true" group-title="Radios Chile",🇨🇱 Radio Condell 92.7 FM - Curicó
 http://5.9.65.9:8037/stream
+#EXTINF:-1 tvg-id="ParrandaVallenata.co@SD" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="Vallenato",🇨🇴 Parranda Vallenata - Colombia
+https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 tvg-id="SupermusicaTV.co@SD" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" group-title="TV Latina",🇨🇴 Supermusica TV - Colombia
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1 tvg-id="ChamameTV.ar@SD" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="TV Latina",🇦🇷 Chamame TV - Argentina
+https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
+#EXTINF:-1 tvg-id="KandelaTV.ve@SD" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="TV Latina",🇻🇪 KandelaTV - Venezuela
+https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
+#EXTINF:-1 tvg-id="MakaoTV.do@SD" tvg-logo="https://i.imgur.com/asD5y7i.png" group-title="TV Latina",🇩🇴 Makao TV - República Dominicana
+https://live.obslivestream.com/makaomux/index.m3u8
+#EXTINF:-1 tvg-id="FuegoTV.do@SD" tvg-logo="https://i.imgur.com/T9vWjeB.png" group-title="TV Latina",🇩🇴 Fuego TV - República Dominicana
+https://streamunoapp.com:3553/live/cromtvlive.m3u8
+#EXTINF:-1 tvg-id="PlusMaisUm.br@HD" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="TV Latina",🇧🇷 +MaisUm - Brasil
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="LaMoradaRadioTV.co@SD" tvg-logo="https://i.imgur.com/E3wDEX5.png" group-title="Radio TV Latina",🇨🇴 La Morada Radio TV - Colombia
+https://movil.ejeserver.com/live/lamoradatv.m3u8
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-logo="https://i.imgur.com/tnFZY5O.png" group-title="Radio TV Latina",🇪🇨 Ecua Stereo Radio TV - Ecuador
+https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
+#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="Radio TV Latina",🇪🇨 Radio Punto Rojo 89.7 FM Guayaquil - Ecuador
+https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
+#EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-logo="https://i.imgur.com/TJ4gWQM.png" group-title="Radio TV Latina",🇦🇷 Mas FM - Argentina
+https://vivo.solumedia.com:19360/masfm/masfm.m3u8
+#EXTINF:-1 tvg-id="DanceTelevision.nl@SD" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" group-title="Dance internacional",🇳🇱 Dance Television - Países Bajos
+https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+#EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee@SD" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png" group-title="Dance internacional",🇪🇪 DanceTV Deep House District - Estonia
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+#EXTINF:-1 tvg-id="ImpactTVDance.ro@SD" tvg-logo="https://ritsatv.ru/files/poster/medium/900491.webp" group-title="Dance internacional",🇷🇴 Impact TV Dance - Rumania
+https://online.tvimpact.live/hls/dancetv.m3u8
