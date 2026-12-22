@@ -680,3 +680,11 @@ https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="TV Musical",Clubbing TV
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Regional Mexicano",🇲🇽 Bandamax HD
+https://streaming.onnethn.com/Bandamax/index.m3u8
+
+#EXTINF:-1 group-title="Romanticos",Stingray Romance Latino
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Os3kRRP.png" group-title="Pop Latino",Stingray Today's Latin Pop
+https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
