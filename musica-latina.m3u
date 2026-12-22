@@ -661,3 +661,8 @@ https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 https://online.tvimpact.live/hls/dancetv.m3u8
 #EXTINF:-1 tvg-id="LaMexicanaColbun.cl" tvg-country="CL" radio="true" group-title="Radios Chile - Maule",🇨🇱 Radio La Mexicana 98.3 FM - Colbún
 https://backend.anii.io/api/a/audio3.tustreaming.cl/7060/colbun
+#EXTINF:-1 tvg-name="Stingray Karaoke" group-title="STINGRAY MUSIC",Stingray Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-name="Stingray Hit List" group-title="STINGRAY MUSIC",Stingray Hit List
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
