@@ -13,7 +13,7 @@ https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/6
 https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 #EXTINF:-1 group-title="Regional mexicano",Vevo Regional Mexicano (Pluto TV)
 https://jmp2.uk/plu-64dab5fe35425100080e2991.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="Regional mexicano",Teleritmo - Mexico
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="Regional mexicano" tvg-country="MX",Teleritmo - Mexico
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FnszRg3/Logo-Moon-TV.png" group-title="Tropical - Bachata y merengue",Tropical Moon TV
 https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/1.m3u8
@@ -43,8 +43,6 @@ https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
 https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
 #EXTINF:-1 group-title="Musica latina y variada",Vevo Iconos Latinos (Pluto TV)
 https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",MusicTop
-https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
 #EXTINF:-1 tvg-id="1564" tvg-name="Ritmo Top Latino" tvg-logo="https://i.ibb.co/RkfMLQ1H/Logo-Ritmo-Top-Latino-TV.png" group-title="Musica latina y variada",Ritmo Top Latino TV
 https://5ff3d9babae13.streamlock.net/vzzfdajnnf/vzzfdajnnf/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VRl8nPZ.png" group-title="Musica latina y variada",Top Latino TV - Peru
@@ -253,8 +251,6 @@ https://audio2.tustreaming.cl/7320/stream
 http://archi-us.digitalproserver.com/amiga.aac
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Mágica 89.5 - Talca
 https://archi-us.digitalproserver.com/magica.aac
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Futura 100.7 - Talca
-http://stream5.eltelon.com/futura.aac
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Digital FM 105.5 - Talca
 https://radio.digitalfm.cl:8000/talca
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Inside FM - Curicó
@@ -375,7 +371,7 @@ https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
 https://www.rewindmusic.cl/senal/m3u/playlist.m3u8
 #EXTINF:-1 tvg-id="13" tvg-name="Ruidos TV" tvg-logo="https://www.m3u.cl/logo/13_Ruidos_TV.png" group-title="Musica",Ruidos TV
 https://tv1.ruidosfm.cl/ruidostv/stream.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="Urban TV" tvg-logo="https://www.m3u.cl/logo/14_Urban_TV.png" group-title="Musica",Urban TV
+#EXTINF:-1 tvg-id="14" tvg-name="Urban TV" tvg-logo="https://www.m3u.cl/logo/14_Urban_TV.png" group-title="Musica",Urban TV · urbanrevolution.es
 https://urbanrevolution.es:8443/live/TV/playlist.m3u8
 #EXTINF:-1 tvg-id="898" tvg-name="Buenisima Radio TV" tvg-logo="https://www.m3u.cl/logo/898_Buenisima_Radio_TV.png" group-title="Colombia",Buenisima Radio TV
 https://stream.mediaserver.com.co:8088/live/buenisimatv.m3u8
@@ -433,7 +429,7 @@ https://mdstrm.com/video/631f6f0fe4eba7082bc551ad.m3u8
 https://cloudpro.servidoresdestream.com:8081/8036/index.m3u8
 #EXTINF:-1 tvg-id="955" tvg-name="MCRT 80s" tvg-logo="https://www.m3u.cl/logo/955_MCRT_80s.png" group-title="Musica",MCRT 80s
 https://stmv.negotv.com/80s2021/80s2021/playlist.m3u8
-#EXTINF:-1 tvg-id="949" tvg-name="MCRT Banda" tvg-logo="https://www.m3u.cl/logo/949_MCRT_Banda.png" group-title="Musica",MCRT Banda
+#EXTINF:-1 tvg-id="949" tvg-name="MCRT Banda" tvg-logo="https://www.m3u.cl/logo/949_MCRT_Banda.png" group-title="Musica" tvg-country="CA",MCRT Banda
 https://stmv.negotv.com/bandamx/bandamx/playlist.m3u8
 #EXTINF:-1 tvg-id="950" tvg-name="MCRT Cristiana" tvg-logo="https://www.m3u.cl/logo/950_MCRT_Cristiana.png" group-title="Musica",MCRT Cristiana
 https://stmv.negotv.com/religion2021/religion2021/playlist.m3u8
@@ -463,11 +459,11 @@ https://vcp.myplaytv.com/oxigeno/oxigeno/playlist.m3u8
 https://panctv.ddns.net/hls/ar/live.m3u8
 #EXTINF:-1 tvg-id="1424" tvg-name="Parentesis TV" tvg-logo="https://www.m3u.cl/logo/1424_Parentesis_TV.png" group-title="Musica",Parentesis TV
 https://freya.mivideo.pro/parentesistv/index.m3u8
-#EXTINF:-1 tvg-id="1722" tvg-name="Pasion Ranchera" tvg-logo="https://www.m3u.cl/logo/1722_Pasion_Ranchera.png" group-title="Musica",Pasion Ranchera
+#EXTINF:-1 tvg-id="1722" tvg-name="Pasion Ranchera" tvg-logo="https://www.m3u.cl/logo/1722_Pasion_Ranchera.png" group-title="Musica" tvg-country="CL",Pasion Ranchera
 https://tv.arkeo.cl:19360/8068/8068.m3u8
-#EXTINF:-1 tvg-id="1092" tvg-name="Planeta TV" tvg-logo="https://www.m3u.cl/logo/1092_Planeta_TV.png" group-title="Musica",Planeta TV
+#EXTINF:-1 tvg-id="1092" tvg-name="Planeta TV" tvg-logo="https://www.m3u.cl/logo/1092_Planeta_TV.png" group-title="Musica",Planeta TV · live.obslivestream.com
 https://live.obslivestream.com/planetatv/index.m3u8
-#EXTINF:-1 tvg-id="1014" tvg-name="PlanetaTV" tvg-logo="https://www.m3u.cl/logo/1014_PlanetaTV.png" group-title="Musica",PlanetaTV
+#EXTINF:-1 tvg-id="1014" tvg-name="PlanetaTV" tvg-logo="https://www.m3u.cl/logo/1014_PlanetaTV.png" group-title="Musica",PlanetaTV · tls-cl.cdnz.cl
 https://tls-cl.cdnz.cl/envivo/live/playlist.m3u8
 #EXTINF:-1 tvg-id="31" tvg-name="Portal FoxMix" tvg-logo="https://www.m3u.cl/logo/31_Portal_FoxMix.png" group-title="Musica",Portal FoxMix
 https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8
@@ -513,7 +509,7 @@ https://vdo1.streamgato.us:3359/live/tvexitoslive.m3u8
 https://panel.tvstream.cl:1936/8024/8024/playlist.m3u8
 #EXTINF:-1 tvg-id="1476" tvg-name="Urban Pro DJ" tvg-logo="https://www.m3u.cl/logo/1476_Urban_Pro_DJ.png" group-title="Musica",Urban Pro DJ
 https://vdochile.com:3115/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="1632" tvg-name="Urban TV" tvg-logo="https://www.m3u.cl/logo/1632_Urban_TV.png" group-title="Musica",Urban TV
+#EXTINF:-1 tvg-id="1632" tvg-name="Urban TV" tvg-logo="https://www.m3u.cl/logo/1632_Urban_TV.png" group-title="Musica",Urban TV · sistemastr.tropicalmoonmedia.com
 https://sistemastr.tropicalmoonmedia.com:443/live/219197C7B6902B1A4D33D19600E9BE7A/4.m3u8
 #EXTINF:-1 tvg-id="1633" tvg-name="Urbano Public" tvg-logo="https://www.m3u.cl/logo/1633_Urbano_Public.png" group-title="Musica",Urbano Public
 https://sistemastr.tropicalmoonmedia.com:443/live/D68FF3D942FDBED1303B0567B5C75E3D/23.m3u8
@@ -535,390 +531,6 @@ https://tv1.ruidosfm.cl/ruidosfm/stream.m3u8
 https://paneltv.stream:19360/estacion/estacion.m3u8
 #EXTINF:-1 tvg-id="145" tvg-name="Corazon Llanero" tvg-logo="https://www.m3u.cl/logo/145_Corazon_Llanero.png" group-title="Venezuela",Corazon Llanero
 https://vcp11.myplaytv.com/coll/coll/playlist.m3u8
-
-#EXTINF:-1 group-title="Salsa",Tropical Moon Salsa TV
-https://srv.tropicalmoonmedia.com/musictv/musictv/playlist.m3u8
-#EXTINF:-1 group-title="Salsa",Salsa Gorda Television
-https://live20.bozztv.com/akamaissh101/ssh101/qMUAZEy/playlist.m3u8
-#EXTINF:-1 group-title="Salsa",Salsa Latina FM TV
-https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/1g2H4Rx/logo-Cumbia-Mix.png" group-title="Cumbia",Cumbia Mix
-https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/P53HmcX/Logo-Cumbia-TV.png" group-title="Cumbia",Tropical Moon Cumbia TV
-https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/6.m3u8
-#EXTINF:-1 group-title="Regional mexicano",Lobo TV
-https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
-#EXTINF:-1 group-title="Regional mexicano",Vevo Regional Mexicano (Pluto TV)
-https://jmp2.uk/plu-64dab5fe35425100080e2991.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="Regional mexicano",Teleritmo - Mexico
-https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/FnszRg3/Logo-Moon-TV.png" group-title="Tropical - Bachata y merengue",Tropical Moon TV
-https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/1.m3u8
-#EXTINF:-1 group-title="Tropical - Bachata y merengue",Tu Musica HD - Republica Dominicana
-https://mlb.essastream.com:8081/tumusicahd/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Tropical - Bachata y merengue",TV Exitos - Republica Dominicana
-https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
-#EXTINF:-1 group-title="Tropical - Bachata y merengue",La Tremenda TV - Peru
-https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Chile",VClassicTV Tropical - Chile
-https://5eaccbab48461.streamlock.net:1936/8222/8222/.m3u8
-#EXTINF:-1 group-title="Tropical",Tropical Music TV
-https://59a564764e2b6.streamlock.net/vallenato/tropical/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/27Rnpd4M/Logo-La-Kalle-TV.png" group-title="Tropical",La Kalle TV - Colombia
-https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
-#EXTINF:-1 group-title="Tropical",Tropi Q TV
-https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rVKroNW.png" group-title="Tropical",Vallenato Internacional
-https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
-#EXTINF:-1 group-title="Urbano y reggaeton",Urban Mix
-https://cloud.tvomix.com/URBANMIX/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/37WVQN0/logo-Urban-TV.png" group-title="Urbano y reggaeton",Tropical Moon Urban TV
-https://sistemastr.tropicalmoonmedia.com/vivalivepublic/BjseGwS28B/23.m3u8
-#EXTINF:-1 group-title="Urbano y reggaeton",Urbano TV - Costa Rica
-https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",VM Latino
-https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",Vevo Iconos Latinos (Pluto TV)
-https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",MusicTop
-https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/RkfMLQ1H/Logo-Ritmo-Top-Latino-TV.png" group-title="Musica latina y variada",Ritmo Top Latino TV
-https://5ff3d9babae13.streamlock.net/vzzfdajnnf/vzzfdajnnf/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VRl8nPZ.png" group-title="Musica latina y variada",Top Latino TV - Peru
-https://5cefcbf58ba2e.streamlock.net:543/tltvweb/latintv.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/khVMHLB/Logo-Telemusica.jpg" group-title="Musica latina y variada",Telemusica - Colombia
-https://canal.mediaserver.com.co/live/telemusica.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",Melody Channel - Colombia
-https://5b464b69d264e.streamlock.net/Channels_live/ngrp:MelodyChannel_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://mundodelamusicachile.cl/wp-content/uploads/2021/05/Sin-ti%CC%81tulo-1.png" group-title="Chile",Mundo de la Musica TV - Chile
-https://videostreaming.cloudserverlatam.com:443/8078/8078/playlist.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",Mix TV - Peru
-https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/9VrTZvq/Logo-Media-TV.png" group-title="Musica latina y variada",Media TV - Tropical Moon
-https://sistemastr.tropicalmoonmedia.com/live/748C7FAABE933B124F1EE76413C7797C/3.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ZzSvRJ6X/Logo-Corazon-TV.png" group-title="Romantica y variada",Corazon TV
-https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8
-#EXTINF:-1 group-title="Clasicos y retro",Vintage Music
-https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
-#EXTINF:-1 group-title="Chile",V Classic TV - Chile
-https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
-#EXTINF:-1 group-title="Chile",Retro Plus TV - Chile
-https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pJZsZR8/Logo-Retro-Plus-TV-2.png" group-title="Chile",Retro Plus TV 2 - Chile
-https://59f1cbe63db89.streamlock.net:1443/retroplussenal2/retroplussenal2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/80qfDFn/Logo-Retro-Plus-TV.png" group-title="Chile",Retro Plus TV 3 - Chile
-https://tls-cl.cdnz.cl/retroplustvtres/live/playlist.m3u8
-#EXTINF:-1 group-title="Chile",13 Festival - Chile
-https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
-#EXTINF:-1 group-title="Chile",Rewind TV - Chile
-https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
-#EXTINF:-1 group-title="Chile",Sabor TV - Chile
-https://v1.tustreaming.cl/sabortv/index.m3u8
-#EXTINF:-1 group-title="Chile",Retromusica Television - Chile
-https://vdochile.com:3864/stream/play.m3u8
-#EXTINF:-1 group-title="Chile",Ritoque TV - Chile
-https://streaming.purum.cl/ritoquetv/index.m3u8
-#EXTINF:-1 group-title="Chile",Genial TV - Chile
-https://v1.tustreaming.cl/genialtv/index.m3u8
-#EXTINF:-1 group-title="Chile",Solo Bailalo - Chile
-https://5ff3d9babae13.streamlock.net/8016/8016/playlist.m3u8
-#EXTINF:-1 group-title="Chile",La Granja TV - Chile
-https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",PowerHD - Argentina
-https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
-#EXTINF:-1 group-title="Clasicos y retro",Retroclub - Argentina
-https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
-#EXTINF:-1 group-title="Folclore",Folcloreando TV - Argentina
-https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",Zona Music TV - Costa Rica
-https://acceso.radiosportstv.online:3022/stream/play.m3u8
-#EXTINF:-1 group-title="Musica latina y variada",EuroLatina TV - Espana
-https://limited1.todostreaming.es/live/eurolatina-livestream.m3u8
-#EXTINF:-1 group-title="Urbano y reggaeton",Portal Foxmix - Colombia
-https://593b04c4c5670.streamlock.net/portalfoxmix/portalfoxmix/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV" tvg-logo="https://i.imgur.com/1UokOyN.png",FM Plus TV - Antofagasta
-https://v2.tustreaming.cl/fmplus/index.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV" tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png",Radio Pudahuel TV
-https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Dance FM TV
-https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Chocolate FM TV
-https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",AE Radio TV
-https://tls-cl.cdnz.cl/aeradio/live/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Edelweiss TV
-https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio La Serena TV
-https://5ff3d9babae13.streamlock.net/chrgkqgkyb/chrgkqgkyb/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Zona 90.3 TV
-https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",PalMundo FM TV
-https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Patagonia Radio TV
-https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Sensacion Costa TV
-https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Suyai TV
-https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Fantasia TV
-https://v2.tustreaming.cl/fantasiatv/index.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Ancoa TV - Linares
-https://v2.tustreaming.cl/radioancoatv/index.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Frecuencia Uno TV
-https://v1.tustreaming.cl/frecuencia1tv/index.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Popular TV
-https://tv.arkeo.cl:19360/8052/8052.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Teleangol Radio TV
-https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/playlist.m3u8
-#EXTINF:-1 group-title="Chile - Radio TV",Radio Duna TV
-https://mdstrm.com/live-stream-playlist/67ed8a8d6db4af9a0188555c.m3u8
-#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",FM+ 92.3 - Talca
-https://audio5.tustreaming.cl/8010/fmmas
-#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Paloma 97.5 - Talca
-https://audio3.tustreaming.cl/7320/stream
-#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Futura 100.7 - Talca
-https://sonicstream-puntual.grupozgh.cl/8166/futurafm
-#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Marisol 101.5 - Talca
-https://audio0.tustreaming.cl/7620/stream
-#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",RE7 105.9 - Talca
-https://cp.sonicpanel.stream/8050/stream
-#EXTINF:-1 radio="true" group-title="Chile - Radios Maule",Radio Chilena del Maule
-https://archi-us.digitalproserver.com/chilena_maule.aac
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",FM Plus - Antofagasta
-https://streaming.conectaapp.cl/fmplus
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Corazon
-https://20823.live.streamtheworld.com/CORAZON_SC
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Carinosa
-https://archi-us.digitalproserver.com/carinosa-fm.aac
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Azucar Santiago
-https://audio1.tustreaming.cl:10953/azucarsantiago
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Festival
-https://stream.festival.cl/1
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Universo
-https://unlimited11-cl.dps.live/universo/aac/icecast.audio
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Concierto
-https://21933.live.streamtheworld.com/CONCIERTOAAC_SC
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Radio Futuro
-https://20323.live.streamtheworld.com/FUTUROAAC_SC
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Rock & Pop
-https://20823.live.streamtheworld.com/ROCK_AND_POP_SC
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",FM Dos
-https://20833.live.streamtheworld.com/FMDOSAAC_SC
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Los 40 Chile
-https://20823.live.streamtheworld.com/LOS40_CHILE_SC
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Club 80 Retro
-https://ecuamedios.net/8022/stream
-#EXTINF:-1 radio="true" group-title="Chile - Radios FM",Club 80 Dance
-https://ecuamedios.net/7024/stream
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",La Chilena TV - Chile
-https://vdochile.com:3134/stream/play.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",Estacion TV - Chile
-https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Estacion Ranchera Chile (Radio)
-https://app.sonicpanelradio.com/8046/stream
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Venus FM Ranchera - Lota (Radio)
-https://hls.venusradiofm.cl/stream/venus_fm_ranchera.mp3
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Orale Radio - Calama
-https://stream.zeno.fm/2umtrdqu0nhvv
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Radio La Chukara - Santa Juana
-https://stm7.voxhd.com.br:10788/;
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio ranchera" radio="true",Radio La Poderosa - San Fernando
-https://streaming.viphosting.cl:8022/poderosarengo
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Pudahuel - Audio
-https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUEL.mp3
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano TV",Conecta TV - Mexico
-https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",Ke Buena 92.9 - Ciudad de Mexico (Radio)
-https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENAAAC.aac
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Mejor 97.7 - Ciudad de Mexico (Radio)
-https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM.mp3
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Z 107.3 - Ciudad de Mexico (Radio)
-https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",Banda 93.3 - Monterrey (Radio)
-https://playerservices.streamtheworld.com/api/livestream-redirect/XHQQ_FMAAC.aac
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Ranchera de Monterrey (Radio)
-https://streamingcwsradio30.com/8242/stream
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",La Z 103.5 - Ciudad Juarez (Radio)
-https://playerservices.streamtheworld.com/api/livestream-redirect/XHEM_FMAAC.aac
-#EXTINF:-1 tvg-country="MX" group-title="Mexico - Regional mexicano Radio" radio="true",Ke Buena - Iguala (Radio)
-https://streaming.servicioswebmx.com/8292/stream
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia y tropical TV",Karibena TV - Peru
-https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia y tropical TV",Radio Tropical TV - Tarapoto
-https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia y tropical TV",Turbo Mix Radio TV - Peru
-https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa TV",Radio Chalaca - Callao (HLS)
-https://servilive.com:3414/hybrid/play.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",La Fabulosa Radio y TV - Peru
-https://eu1.servers10.com:8081/8004/index.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio Master TV - Peru
-https://videoserver.tmcreativos.com:19360/radiomaster/radiomaster.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio Rumba TV - Peru
-https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio Onda Digital TV - Peru
-https://live.ondadigitaltv.com/RADIOODTV/index.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",Radio San Borja TV - Peru
-https://stream.mediacorp.pe/srt/3/playlist.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Folclore TV",Folklore TV - Peru
-https://play.folkloretv.pe/StreamSD/index.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Folclore TV",Sanjuanera TV - Peru
-https://live.obslivestream.com/sanjuanera/index.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - TV musical variada",TV Peruanisima - Peru
-https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Nueva Q 107.1 - Peru (Radio)
-https://mdstrm.com/audio/6839e1f153fcf56d988d5943/live.m3u8?property=aiir
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Radio Cumbia Mix - Lima
-https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Radio Karibena - Lima (Audio)
-https://karibena.egostreaming.pe/radio/6898b6e52d9e088a6de159/
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Cumbia Radio" radio="true",Radio Nova - Peru
-https://panel.innovatestream.pe:10989/stream
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Radiomar 106.3 - Peru (Radio)
-https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e261d2efddf5bfbc2d3d
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Radio Panamericana - Lima
-https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio?property=.com
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Panamericana Salsa Power - Peru
-https://mdstrm.com/audio/6598b751261d9e088a6deadd/icecast.audio
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",Radio Salsa Peru
-https://stream.zeno.fm/f19941g3teruv
-#EXTINF:-1 tvg-country="PE" group-title="Peru - Salsa Radio" radio="true",La Salsa Maestra - Lima
-https://stream.zeno.fm/bg1x7btnekeuv
-#EXTINF:-1 group-title="RADIOS DEL MAULE",FM Plus 92.3 - Talca
-https://audio5.tustreaming.cl/8010/fmmas
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Paloma 97.5 - Talca
-https://audio3.tustreaming.cl/7320/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Chilena del Maule 91.7 - Talca
-https://archi-us.digitalproserver.com/chilena_maule.aac
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Lautaro 970 AM - Talca
-https://audio2.tustreaming.cl/7320/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Amiga - Talca
-http://archi-us.digitalproserver.com/amiga.aac
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Mágica 89.5 - Talca
-https://archi-us.digitalproserver.com/magica.aac
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Futura 100.7 - Talca
-http://stream5.eltelon.com/futura.aac
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Digital FM 105.5 - Talca
-https://radio.digitalfm.cl:8000/talca
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Inside FM - Curicó
-https://live.insidefm.cl/listen/insidefm/high
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Pop Radio 101.1 - Curicó
-https://live-audio-lite-1.digitalproserver.com/proxy/popradio/popradio
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Condell 92.7 - Curicó
-https://zeus.miradio.pro/radio/8090/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Curicó - Curicó
-https://stream.zeno.fm/otdiaycntj8vv
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Favoritos - Curicó
-https://zeus.miradio.pro/listen/favoritos/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Lola - Curicó
-https://centova.neonetwork.cl:9154/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Primordial - Curicó
-https://cast1.my-control-panel.com/proxy/primordial/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Maulina FM - Constitución
-https://audio5.tustreaming.cl/7010/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Mutrun - Constitución
-https://stream.islahostingla.com/8024/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Perla del Maule 106.7 - Constitución
-https://grupcomunicados.us:8084/;
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Cauquenesnet - Cauquenes
-https://c15.radioboss.fm:18476/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Bellavista 104.3 - Cauquenes
-https://stream.zeno.fm/0oad4ij5sqcvv
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Central - Cauquenes
-https://sonicpanel.totalstreaming.net/8140/stream
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Dinastía 101.9 - Cauquenes
-http://archi-us.digitalproserver.com/dinastia.aac
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Red Géminis - Cauquenes
-https://audio.streaminghd.cl:2000/stream/redgeminis/;stream.mp3
-#EXTINF:-1 group-title="RADIOS DEL MAULE",Radio Buena Nueva - Chanco
-https://archi-us.digitalproserver.com/buena-nueva.aac
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",Radio Carolina TV - Chile
-https://unlimited2-cl-isp.dps.live/carolinatv/carolinatv.smil/carolinatv/livestream1/chunks.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",Romántica TV - Chile
-https://unlimited2-cl-isp.dps.live/romanticatv/romanticatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical",FM Tiempo TV - Chile
-https://unlimited2-cl-isp.dps.live/fmtiempotv/fmtiempotv.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Imagina - Chile
-https://20823.live.streamtheworld.com/IMAGINA_SC
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Activa - Chile
-https://24483.live.streamtheworld.com/ACTIVA_SC
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Disney Chile - Chile
-https://unlimited11-cl.dps.live/disney/mp364k/icecast.audio
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Nostálgica FM - Chile
-https://unlimited11-cl.dps.live/nostalgica/mp3/icecast.audio
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Canal 95 Antofagasta - Chile
-https://streaming.conectaapp.cl/canal95
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Punto 7 Valparaíso - Chile
-http://unlimited3-cl.dps.live/p7valparaiso/aac/icecast.audio
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Sónar FM - Chile
-https://us-b4-pe-ev5-audio.cdn.mdstrm.com/live-audio-aw/5c915724519bce27671c4d15
-#EXTINF:-1 tvg-country="PE" group-title="Perú - TV musical",Andina RTV - Perú
-https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
-#EXTINF:-1 tvg-country="PE" group-title="Perú - Radios musicales" radio="true",La Noventera - Perú
-https://host.gometri.com/proxy/lanoventera/stream/
-#EXTINF:-1 tvg-country="AR" group-title="Argentina - TV musical",Power Max Radio TV - Argentina
-https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
-#EXTINF:-1 tvg-country="AR" group-title="Argentina - TV musical",Beats Radio TV - Argentina
-https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
-#EXTINF:-1 tvg-country="AR" group-title="Argentina - TV musical",Radio Conexión Web TV - Argentina
-https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
-#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",Planeta Cuarteto - Argentina
-https://streaming.radiosenlinea.com.ar:10763/live
-#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",La Popu 92.3 - Argentina
-https://playerservices.streamtheworld.com/api/livestream-redirect/lapopu.mp3?dist=c3-web
-#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",FM Cumbiambera - Argentina
-https://streaming1.locucionar.com/proxy/fmcumbiambera?mp=/stream
-#EXTINF:-1 tvg-country="AR" group-title="Argentina - Radios musicales" radio="true",Cosquín Rock - Argentina
-https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3
-#EXTINF:-1 tvg-country="CO" group-title="Colombia - TV musical",Buenísima Radio TV - Colombia
-https://canal.mediaserver.com.co/live/buenisimatv.m3u8
-#EXTINF:-1 tvg-country="CO" group-title="Colombia - TV musical",Más Música FM TV - Colombia
-https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Bonita 106.7 TV - Ecuador
-https://cloudvideo.servers10.com:8081/8154/index.m3u8
-#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Cuenca Estéreo TV - Ecuador
-https://eu1.servers10.com:8081/8074/index.m3u8
-#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Alegría 98.5 TV - Ecuador
-https://video.compuwebecuador.com:3844/stream/play.m3u8
-#EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Radio Online EC - Ecuador
-https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
-#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Criolla 106.1 FM - República Dominicana
-https://streaming.grupomediosdelnorte.com:8002/stream
-#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Radio Guarachita - República Dominicana
-https://radiordomi.com/8610/stream
-#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Bravísima FM - República Dominicana
-https://radio.hostlagarto.com:9924/stream
-#EXTINF:-1 tvg-country="DO" group-title="República Dominicana - Radios musicales" radio="true",Samsdigital FM - República Dominicana
-https://stream12.hcnetwork.net:7000/stream
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Dance",Dance FM TV - Chile
-https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Retro",Rewind TV - Chile
-https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Retro",Retromúsica Televisión - Chile
-https://vdochile.com:3864/stream/play.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Retro",V Classic TV - Chile
-https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Variada",Radio Zona 90.3 TV - Chile
-https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - TV musical - Rock",Ritoque TV - Chile
-https://streaming.purum.cl/ritoquetv/index.m3u8
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Club Dance Chile - Chile
-https://audio.bitsur.cl/8002/stream
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Lado B Classic Dance - Chile
-https://audio.streaminghd.cl:2000/stream/ladobclassicdance
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Mix 360 - Chile
-https://sp001.servidoresph.com:7035/stream
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - 80s y 90s" radio="true",Club Retro Hits - Chile
-https://stream.mohosting.cl/9635/stream
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - 80s y 90s" radio="true",Radio Club 80 Clásicos - Chile
-https://stream.radioclub80.cl:8002/clasicos80.mp3
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Radio Club 80 Eurobeat - Chile
-https://stream.radioclub80.cl:8032/stream.euro80flac
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - Dance y electrónica" radio="true",Radio Club 80 Trance - Chile
-https://stream.radioclub80.cl:8052/trance80.acc
-#EXTINF:-1 tvg-country="CL" group-title="Chile - Radio - 80s y 90s" radio="true",Recuerdos Retro - Chile
-https://sonic.portalfoxmix.cl/8226/stream
-
 #EXTINF:-1 tvg-country="MX" group-title="Regional mexicano",Stingray Exitos Regional Mexicano
 https://jmp2.uk/plu-6a73b8f1744143378ce88eae.m3u8
 #EXTINF:-1 tvg-country="PE" group-title="Cumbia peruana",Mas Cumbia TV
@@ -949,106 +561,52 @@ https://sonic01.zglobalhost.com/8076/stream
 https://usa16.fastcast4u.com/proxy/deren?mp=/1
 #EXTINF:-1 tvg-country="PY" group-title="Paraguay - TV musical",Venus Media TV - Paraguay
 https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
-
 #EXTINF:-1 tvg-country="PY" group-title="Paraguay - TV musical",Alcance FM Play TV - Paraguay
 https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
-
 #EXTINF:-1 tvg-country="PY" group-title="Paraguay - TV musical",Dismar Radio TV - Paraguay
 https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
-
 #EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",America Estereo Quito TV
 https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
-
 #EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Antena Uno Radio Video
 https://tvdatta.com:3578/live/antenaunolive.m3u8
-
 #EXTINF:-1 tvg-country="EC" group-title="Ecuador - TV musical",Bacan Te Veo TV
 https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
-
 #EXTINF:-1 tvg-country="BR" group-title="Brasil - Rock",Lamore Rock Show TV
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV",Radio Graneros TV
 https://5ff3d9babae13.streamlock.net/rravdcnywy/rravdcnywy/playlist.m3u8
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Play FM 100.9 - Chile
 https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",FM Okey - Chile
 https://streaming.fmokey.cl/moviles.mp3
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",FM Oyeme - Chile
 https://sonic.portalfoxmix.club/8128/stream
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Isadora
 https://streaming.comunicacioneschile.net/9326/stream.aac
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Salsa y tropical" radio="true",Charanga Latina
 https://sonic.portalfoxmix.club/8046/stream
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Dance" radio="true",Europa Beat
 https://s4.radio.co/s13e4f2090/listen
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",SuperStereo Network
 https://icecast.centaury.cl:7610/SSDEMO
-
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radios musicales" radio="true",Radio Clasica FM Chile
 https://sp001.servidoresph.com:8130/;
-
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Talca FM Online - Clasicos
 https://sonic.streamingchilenos.com:7047/;
-
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Contagio 88.1 - Talca
 https://sonic.mallocohosting.cl/8064/stream
-
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Universidad de Talca - Clasica
 http://iradio.utalca.cl:8000/fm
-
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Universidad de Talca - Folclore
 http://iradio.utalca.cl:8000/am
-
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Oleajes 92.5 - Constitucion
 https://audio3.tustreaming.cl/7180/stream
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Magica 89.5 FM - Talca
-https://archi-us.digitalproserver.com/magica.aac
-
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Marisol 101.5 FM - Talca
-https://audio0.tustreaming.cl/7620/stream
-
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Tu Musica FM - Talca
-https://stream-175.surfernetwork.com/np94fazb5nhvv
-
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Lola FM - Curico
-https://centova.neonetwork.cl:9154/stream
-
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Inolvidable FM - Curico
 https://hallstreaming.com/listen/inolvidable_online/stream
-
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Favoritos - Curico
-https://zeus.miradio.pro/listen/favoritos/stream
-
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Primordial - Curico
-https://cast1.my-control-panel.com/proxy/primordial/stream
-
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Concepto Online - Linares
-https://stream.zeno.fm/fkn8ndkwty8uv
-
 #EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Fantasia FM - Molina
 https://app0102.sonicpanelradio.com:8374/stream
-
-#EXTINF:-1 tvg-country="CL" group-title="RADIOS DEL MAULE" radio="true",Radio Especial 100.3 FM - Molina
-https://sonic01.zglobalhost.com/8076/stream
-
 #EXTINF:-1 tvg-country="MX" tvg-logo="https://i.ibb.co/qLhMfbDs/Logo-Free-TV-Banda.png" group-title="TV - México",🇲🇽 FreeTV Banda HD
 https://jmp2.uk/rok-b1ad1b681f5d5b2eb071445b284336ff.m3u8
-#EXTINF:-1 tvg-name="Pasión Ranchera" tvg-logo="https://cdn.m3u.cl/logo/1722_Pasion_Ranchera.png" tvg-country="CL" group-title="Rancheras y Regional Mexicano",Pasión Ranchera
-https://tv.arkeo.cl:19360/8068/8068.m3u8?WebM3UCL
-#EXTINF:-1 tvg-name="Conecta TV" tvg-logo="https://cdn.m3u.cl/logo/16_Conecta_TV.png" tvg-country="MX" group-title="Rancheras y Regional Mexicano",Conecta TV
-https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8?WebM3UCL
-#EXTINF:-1 tvg-name="MCRT Banda" tvg-logo="https://cdn.m3u.cl/logo/949_MCRT_Banda.png" tvg-country="CA" group-title="Rancheras y Regional Mexicano",MCRT Banda
-https://stmv.negotv.com/bandamx/bandamx/playlist.m3u8?WebM3UCL
-#EXTINF:-1 tvg-name="Teleritmo" tvg-logo="https://m3u.cl/logo/680_Teleritmo.png" tvg-country="MX" group-title="Rancheras y Regional Mexicano",Teleritmo
-https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?WebM3UCL
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",FM Más 99.9 TV - Longaví
 https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
 #EXTINF:-1 tvg-country="CL" group-title="Chile - Radio TV" radio="false",Radio Favorita TV - Curicó
@@ -1073,11 +631,3 @@ https://vdochile.com:3246/live/hcggapyulive.m3u8
 https://audio.streaminghd.cl:9148/stream/;stream.mp3
 #EXTINF:-1 tvg-id="RadioCondell.cl" tvg-name="Radio Condell Curicó" radio="true" group-title="Radios Chile",🇨🇱 Radio Condell 92.7 FM - Curicó
 http://5.9.65.9:8037/stream
-#EXTINF:-1 group-title="Chile - Maule",Más Radio TV - Longaví y Parral
-https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
-
-#EXTINF:-1 group-title="Chile - Maule",Radio Ancoa TV - Linares
-https://v2.tustreaming.cl/radioancoatv/index.m3u8
-
-#EXTINF:-1 group-title="Chile - Maule",Radio Vida TV - Curicó
-https://v2.tustreaming.cl/radiovidacurico/index.m3u8
