@@ -1073,3 +1073,11 @@ https://vdochile.com:3246/live/hcggapyulive.m3u8
 https://audio.streaminghd.cl:9148/stream/;stream.mp3
 #EXTINF:-1 tvg-id="RadioCondell.cl" tvg-name="Radio Condell Curicó" radio="true" group-title="Radios Chile",🇨🇱 Radio Condell 92.7 FM - Curicó
 http://5.9.65.9:8037/stream
+#EXTINF:-1 group-title="Chile - Maule",Más Radio TV - Longaví y Parral
+https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
+
+#EXTINF:-1 group-title="Chile - Maule",Radio Ancoa TV - Linares
+https://v2.tustreaming.cl/radioancoatv/index.m3u8
+
+#EXTINF:-1 group-title="Chile - Maule",Radio Vida TV - Curicó
+https://v2.tustreaming.cl/radiovidacurico/index.m3u8
