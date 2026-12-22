@@ -672,37 +672,4 @@ https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="TV Musical",VEVO Pop
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/660c209e19ca71000846cf38/colorLogoPNG.png" group-title="TV Musical",NOW 90s 00s
-https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/pyOjdZs.png" group-title="TV Musical",Retro Music TV
-https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="TV Musical",Clubbing TV
-https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
-#EXTINF:-1 tvg-country="DO" group-title="Merengue",Sabor a Merengue
-https://ss6.domint.net:3004/sam_str/sabor-video/playlist.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Salsa",La Hermandad Salsera
-https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Vallenato",Parranda Vallenata
-https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Vallenato",Sentimiento Vallenato
-https://hvtraficonew.ddns.net/pastocnc4/cnc4/playlist.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Popular",La Despechada TV
-https://servidordevideo.com:3077/live/despechadalive.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Latina",Son Latino
-https://hvtraficonew.ddns.net/pastocnc2/cnc2/playlist.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Popular",Son Popular
-https://hvtraficonew.ddns.net/pastocnc7/cnc7/playlist.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Romantica",Son Corazon
-https://hvtraficonew.ddns.net/pastocnc3/cnc3/playlist.m3u8
-
-#EXTINF:-1 tvg-country="CO" group-title="Retro",Memorias TV
-https://mediacp.us:8081/8002/index.m3u8
